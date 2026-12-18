@@ -1,0 +1,9 @@
+name: nexusforge_analytics
+version: '1.0.0'
+config-version: 2
+profile: nexusforge
+model-paths: ["models"]
+models:
+  nexusforge_analytics:
+    staging:
+      +materialized: view

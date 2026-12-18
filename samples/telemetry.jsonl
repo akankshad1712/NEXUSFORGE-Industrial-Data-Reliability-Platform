@@ -1,0 +1,2 @@
+{"asset_id":"press-014","metric":"vibration_rms","value":0.42,"unit":"mm/s","observed_at":"2026-12-18T08:00:00Z"}
+{"asset_id":"pump-009","metric":"temperature","value":71.8,"unit":"celsius","observed_at":"2026-12-18T08:00:05Z"}

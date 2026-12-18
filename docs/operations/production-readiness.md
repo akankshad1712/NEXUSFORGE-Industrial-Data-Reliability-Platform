@@ -1,0 +1,12 @@
+# Production readiness checklist
+- [ ] Managed secrets and workload identity; no static cloud credentials.
+- [ ] TLS/mTLS and private networking for DB, Kafka and object storage.
+- [ ] RLS policies tested with non-owner application roles.
+- [ ] Outbox and inbox transaction semantics integration-tested.
+- [ ] Retry budgets, DLQ alarms and replay authorization tested.
+- [ ] Schema compatibility gate enforced in CI.
+- [ ] SLO dashboards, paging policy and runbooks exercised.
+- [ ] Backup restore and disaster recovery drill completed.
+- [ ] Load, soak and chaos tests attached to release.
+- [ ] SBOM, dependency scanning, image scanning and signed artifacts.
+- [ ] Rollback and database migration compatibility validated.

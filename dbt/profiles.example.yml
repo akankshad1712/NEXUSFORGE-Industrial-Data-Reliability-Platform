@@ -1,0 +1,12 @@
+nexusforge:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      user: nexusforge
+      password: nexusforge
+      port: 5432
+      dbname: nexusforge
+      schema: analytics
+      threads: 4

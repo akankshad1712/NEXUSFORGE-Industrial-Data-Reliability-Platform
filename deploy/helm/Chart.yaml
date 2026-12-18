@@ -1,0 +1,6 @@
+apiVersion: v2
+name: nexusforge
+description: Industrial data reliability platform
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
