@@ -1,5 +1,5 @@
-from collections import deque
 from time import monotonic
+
 
 class CircuitBreaker:
     """Small in-process breaker; use a shared/distributed implementation when needed."""
@@ -12,9 +12,7 @@ class CircuitBreaker:
     def allow(self) -> bool:
         if self.opened_at is None:
             return True
-        if monotonic() - self.opened_at >= self.recovery_seconds:
-            return True
-        return False
+        return monotonic() - self.opened_at >= self.recovery_seconds
 
     def record_success(self) -> None:
         self.failures = 0

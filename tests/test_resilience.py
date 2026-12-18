@@ -1,5 +1,6 @@
 from nexusforge.infrastructure.resilience import BoundedAdmission, CircuitBreaker
 
+
 def test_admission_applies_backpressure():
     gate = BoundedAdmission(1)
     assert gate.acquire()

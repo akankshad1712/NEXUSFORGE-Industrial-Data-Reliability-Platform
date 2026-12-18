@@ -1,6 +1,7 @@
-import logging
 import json
+import logging
 import sys
+
 
 def configure_logging() -> None:
     logging.basicConfig(

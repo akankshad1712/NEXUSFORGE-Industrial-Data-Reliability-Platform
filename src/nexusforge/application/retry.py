@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 from random import uniform
 
+
 @dataclass(frozen=True)
 class RetryDecision:
     retry: bool

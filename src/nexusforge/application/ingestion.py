@@ -1,6 +1,8 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from uuid import uuid4
+
 from nexusforge.domain.schemas import IngestionAccepted, IngestionRequest
+
 
 def build_ingestion(payload: IngestionRequest, tenant_id: str, idempotency_key: str) -> IngestionAccepted:
     """Create deterministic acceptance metadata.
@@ -14,5 +16,5 @@ def build_ingestion(payload: IngestionRequest, tenant_id: str, idempotency_key: 
         ingestion_id=uuid4(),
         event_id=uuid4(),
         status="accepted_pending_persistence",
-        accepted_at=datetime.now(timezone.utc),
+        accepted_at=datetime.now(UTC),
     )

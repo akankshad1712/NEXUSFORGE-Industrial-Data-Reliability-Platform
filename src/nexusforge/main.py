@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+
 from nexusforge.api.routes import router
 from nexusforge.infrastructure.observability import configure_logging
 

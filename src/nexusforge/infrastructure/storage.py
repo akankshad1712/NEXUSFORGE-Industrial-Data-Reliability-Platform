@@ -1,5 +1,6 @@
 from typing import Protocol
 
+
 class ObjectStore(Protocol):
     def put(self, key: str, body: bytes, content_type: str) -> str: ...
     def get(self, key: str) -> bytes: ...

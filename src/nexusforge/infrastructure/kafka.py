@@ -1,5 +1,7 @@
 import json
+
 from aiokafka import AIOKafkaProducer
+
 
 class KafkaEventPublisher:
     def __init__(self, bootstrap_servers: str):

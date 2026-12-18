@@ -1,5 +1,6 @@
 from nexusforge.application.retry import retry_decision
 
+
 def test_retry_stops_at_max_attempts():
     decision = retry_decision(5, max_attempts=5)
     assert decision.terminal and not decision.retry

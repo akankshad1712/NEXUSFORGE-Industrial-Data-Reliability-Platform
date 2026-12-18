@@ -1,4 +1,5 @@
 from contextvars import ContextVar
+
 from nexusforge.domain.errors import TenantContextMissing
 
 _current_tenant: ContextVar[str | None] = ContextVar("current_tenant", default=None)

@@ -1,7 +1,9 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 from uuid import UUID, uuid4
-from pydantic import BaseModel, Field, ConfigDict
+
+from pydantic import BaseModel, ConfigDict, Field
+
 
 class TelemetryRecord(BaseModel):
     model_config = ConfigDict(extra="forbid")
@@ -28,5 +30,5 @@ class DomainEvent(BaseModel):
     tenant_id: str
     event_type: str
     schema_version: int
-    occurred_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    occurred_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
     payload: dict[str, Any]
